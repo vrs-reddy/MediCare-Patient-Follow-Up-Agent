@@ -180,6 +180,8 @@ MediCare-Agentic-AI/
 │
 ├── MediCare_Agent.ipynb
 ├── patient_data.csv
+├── .env
+├── requirements.txt
 └── README.md
 ```
 
